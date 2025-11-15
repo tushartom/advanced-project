@@ -1,0 +1,134 @@
+@import url("https://fonts.googleapis.com/css2?family=Aldrich&family=Bonheur+Royale&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: black;
+  min-height: 100vh;
+  margin: 0;
+  position: relative;
+  font-family: "Roboto", sans-serif;
+}
+
+.card {
+  background-color: white;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  width: 350px;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 2rem;
+}
+
+.card h1 {
+  font-family: "Aldrich", sans-serif;
+  font-size: 1.5rem;
+  margin-top: 1rem;
+}
+.form-container select {
+}
+
+.form-container button {
+  margin-top: 2rem;
+  border: none;
+  background-color: rgb(15, 242, 15);
+  color: white;
+  padding-block: 5px;
+  font-size: 1.2rem;
+  padding-inline: 7px;
+}
+.form-container button:disabled {
+  background-color: rgb(194, 194, 194);
+  color: rgb(112, 111, 111);
+}
+.form-container button:active {
+  background-color: white;
+  color: black;
+}
+
+.card p {
+  margin-top: 2rem;
+}
+
+.quote {
+  color: white;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.quote p {
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.quote span {
+  font-family: "Bonheur Royale", cursive;
+  text-align: right;
+  display: inline-block;
+  width: 100%;
+  font-size: 2rem;
+}
+
+.meme-container {
+  width: 300px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.meme-container img {
+  max-width: 100%;
+}
+
+.show-project-btn {
+  color: black;
+  background-color: white;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding-block: 6px;
+  padding-inline: 10px;
+  border: none;
+  font-family: "Aldrich", sans-serif;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.fade-enter {
+  opacity: 0;
+}
+.fade-enter-active {
+  opacity: 1;
+
+  transition: opacity 1000ms ease;
+}
+.fade-exit {
+  opacity: 1;
+}
+.fade-exit-active {
+  opacity: 0;
+  transition: opacity 1000ms ease;
+}
+
+@media (max-width: 500px) {
+  .quote {
+    width: 300px;
+  }
+}
